@@ -4,8 +4,8 @@ import Form from '~/components/ui/forms/Form.vue'
 import Input from '~/components/ui/forms/Input.vue'
 import InputGroup from '~/components/ui/forms/InputGroup.vue'
 import Label from '~/components/ui/forms/Label.vue'
-import { useAuth } from '~/composables/api/useAuth'
-import type { AuthRequest } from '~~/shared/auth'
+import { useAuth } from '~/composables/useAuth'
+import type { AuthRequest } from '~~/shared/schemas/auth.schema'
 
 definePageMeta({
   layout: 'admin'

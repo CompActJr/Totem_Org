@@ -6,7 +6,7 @@ import { Navigation, Pagination } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
-import type { Testimonial } from "~/types/organizations.types";
+import type { Testimonial } from "~~/shared/types/organization";
 
 
 const props = defineProps<{

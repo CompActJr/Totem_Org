@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref } from "vue"
-import type { FaqType } from "~/types/organizations.types";
+import type { FaqType } from "~~/shared/types/organization";
 import IntroSectionHeader from "../global/IntroSectionHeader.vue";
 
 

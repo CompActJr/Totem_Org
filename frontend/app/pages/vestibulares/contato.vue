@@ -5,8 +5,8 @@ import InputGroup from '~/components/ui/forms/InputGroup.vue';
 import Label from '~/components/ui/forms/Label.vue';
 import Links from '~/components/ui/links/Links.vue';
 import SectionLayout from '~/components/ui/SectionLayout.vue';
-import { useEmail } from '~/composables/api/useEmail';
-import type { ContatoPayload } from '~/types/email.types';
+import { useEmail } from '~/composables/useEmail';
+import type { ContatoPayload } from '~~/shared/types/email';
 
 
  definePageMeta({

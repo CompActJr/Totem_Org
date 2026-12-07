@@ -16,7 +16,7 @@ const propsClass =  computed(() =>
 
 <template>
     <NuxtLink :to="props.href" 
-        target="_blank" 
+        target="_self" 
         :class="propsClass"
     >
         <span><slot></slot></span>

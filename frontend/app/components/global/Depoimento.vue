@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import type { Testimonial } from '~/types/organizations.types';
+import type { Testimonial } from '~~/shared/types/organization';
 
 const props = defineProps<{
     depoimento: Testimonial,

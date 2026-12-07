@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { Portal } from '~/types/blog.types';
+import type { Portal } from '~~/shared/types/navigation.types';
 import CTA from '../ui/buttons/CTA.vue';
 
 

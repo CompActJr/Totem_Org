@@ -3,9 +3,9 @@ import tailwindcss from "@tailwindcss/vite";
 export default defineNuxtConfig({
 
   runtimeConfig: {
-    apiBaseInternal: process.env.NUXT_API_BASE_INTERNAL || 'http://localhost:9000/api',
-    cookieSecure: process.env.NUXT_COKKIE_SECURE === 'true',
-    nodeProduction: !!process.env.NUXT_NODE_PRODUCTION,
+    cookieSecure: true,
+    apiBaseInternal: '',
+    cookieDomain: '',
   },
 
   css: ['~/assets/css/main.css'],

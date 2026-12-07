@@ -1,6 +1,6 @@
 <script lang="ts" setup>
 import { niveis } from '~/data/static'
-import type { EducationalTypes } from '~/types/organizations.types'
+import type { EducationalTypes } from '~~/shared/types/organization'
 
 interface Props {
   nivel: EducationalTypes

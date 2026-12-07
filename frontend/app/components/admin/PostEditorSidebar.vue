@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import type { BlogEditorMode, BlogUnitSlug, CreatePostSchema, Post } from '~~/shared/posts';
+import type { BlogEditorMode, BlogUnitSlug, Post } from '~~/shared/types/posts';
+import type { CreatePostSchema } from '~~/shared/schemas/post.schema';
 
 
 

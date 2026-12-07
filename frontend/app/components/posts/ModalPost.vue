@@ -3,7 +3,7 @@
 import I_Calendar from '../ui/icons/I_Calendar.vue';
 import I_Tags from '../ui/icons/I_Tags.vue';
 import I_Close from '../ui/icons/I_Close.vue';
-import type { Post } from '~~/shared/posts.ts';
+import type { Post } from '~~/shared/types/posts';
 
 
 defineProps<{

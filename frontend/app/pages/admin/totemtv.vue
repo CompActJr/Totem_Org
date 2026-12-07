@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import VideoEditorSidebar from '~/components/admin/VideoEditorSidebar.vue'
-import { useVideos } from '~/composables/api/useVideos'
-import type { CreateVideoSchema } from '~~/shared/videos'
+import { useVideos } from '~/composables/useVideos'
+import type { CreateVideoSchema } from '~~/shared/schemas/videos.schema'
 
 definePageMeta({ layout: 'admin' })
 

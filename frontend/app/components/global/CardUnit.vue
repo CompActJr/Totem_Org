@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import type { Organization } from '~/types/organizations.types';
+import type { Organization } from '~~/shared/types/organization';
 import CTA from '../ui/buttons/CTA.vue';
 
 const props = defineProps<{

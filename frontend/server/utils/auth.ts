@@ -30,8 +30,9 @@ export function setAuthCookie(event: H3Event, token: string, expiration: string)
 
   setCookie(event, AUTH_COOKIE_NAME, token, {
     httpOnly: true,
-    secure: Boolean(config.cookieSecure),
-    sameSite: 'lax',
+    secure: String(config.cookieSecure) === 'true',
+    sameSite: 'lax' as const,
+    domain: String(config.cookieDomain ?? '').trim(),
     path: '/',
     maxAge,
   })

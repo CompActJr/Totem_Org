@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import type { Activity } from '~/types/organizations.types';
+import type { Activity } from '~~/shared/types/organization';
 
 const props = defineProps<{
      atividade: Activity

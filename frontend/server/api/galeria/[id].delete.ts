@@ -1,5 +1,5 @@
-import { galleryDeleteResponseSchema, galleryIdParamSchema } from '~~/shared/galeria'
-import { getBearerAuthHeaders } from '../../utils/auth'
+import { galleryDeleteResponseSchema, galleryIdParamSchema } from '~~/shared/schemas/galeria.schema'
+import { getBearerAuthHeaders } from '~~/server/utils/auth'
 
 export default defineEventHandler(async (event) => {
   const params = galleryIdParamSchema.safeParse({ id: getRouterParam(event, 'id') })

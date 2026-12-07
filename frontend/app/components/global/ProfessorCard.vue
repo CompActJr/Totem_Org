@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import type { Teacher } from '~/types/organizations.types';
+import type { Teacher } from '~~/shared/types/organization';
 
 interface Props {
     professor: Teacher

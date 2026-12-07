@@ -2,8 +2,8 @@
 import Grid from '~/components/ui/cards/Grid.vue'
 import Post from '~/components/posts/Post.vue'
 import PostEditorSidebar from '~/components/admin/PostEditorSidebar.vue'
-import { useBlogPosts } from '~/composables/api/useBlog'
-import type { CreatePostSchema } from '~~/shared/posts'
+import { useBlogPosts } from '~/composables/useBlog'
+import type { CreatePostSchema } from '~~/shared/schemas/post.schema'
 
 
 definePageMeta({

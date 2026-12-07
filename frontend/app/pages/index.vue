@@ -4,7 +4,7 @@ import IntroSectionHeader from '~/components/global/IntroSectionHeader.vue';
 import CTA from '~/components/ui/buttons/CTA.vue';
 import Grid from '~/components/ui/cards/Grid.vue';
 import SectionLayout from '~/components/ui/SectionLayout.vue';
-import { useVideos } from '~/composables/api/useVideos';
+import { useVideos } from '~/composables/useVideos';
 import { portais } from '~/data/static';
 
 definePageMeta({ layout: 'default' })

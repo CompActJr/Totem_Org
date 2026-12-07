@@ -5,7 +5,7 @@ import {
   colegiosRoutes, totemOnRoutes, vestibularesRoutes,
   mainRoutes
 } from '~/data/menu'
-import type { NavLink } from '~/types/navigation.types'
+import type { NavLink } from '~~/shared/types/navigation.types'
 
 const menuByPrefix = [
   { prefix: '/colegios/unidade/cachoeira-do-sul', routes: cachoeiraDoSulRoutes },

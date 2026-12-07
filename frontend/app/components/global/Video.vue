@@ -1,6 +1,6 @@
 <script lang="ts" setup>
 
-import type { Video } from "~~/shared/videos";
+import type { Video } from "~~/shared/types/videos";
 
 
 const props = defineProps<{ video: Video }>()

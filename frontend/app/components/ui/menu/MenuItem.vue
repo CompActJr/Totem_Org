@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { useMenuState } from '~/composables/useMenuState'
-import type { NavLink } from '~/types/navigation.types'
+import type { NavLink } from '~~/shared/types/navigation.types'
 
 const props = defineProps<{ item: NavLink }>()
 const { openSubmenu, toggleSubmenu, closeAll } = useMenuState()

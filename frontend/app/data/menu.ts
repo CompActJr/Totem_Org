@@ -4,7 +4,7 @@
  */
 
 
-import type { NavLink } from "~/types/navigation.types";
+import type { NavLink } from "~~/shared/types/navigation.types";
 
 export const mainRoutes: NavLink = {
     label: "HOME",

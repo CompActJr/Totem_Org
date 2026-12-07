@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { useAuthSession } from '../../composables/api/session';
+import { useAuthSession } from '../../composables/session';
 import AsideItem from './AsideItem.vue';
 
   const session = useAuthSession()

@@ -8,10 +8,10 @@ import SectionLayout from '~/components/ui/SectionLayout.vue';
 import HeroVocacional from '~/components/colegios/HeroVocacional.vue';
 import WhatsappButton from '~/components/global/WhatsappButton.vue';
 import CardUnit from '~/components/global/CardUnit.vue';
-import { useOrganizations } from '~/composables/api/useOrganizations';
+import { useOrganizations } from '~/composables/useOrganizations';
 import { unidadesColegios, whatssapLinks } from '~/data/static';
-import type { WhatsappLinks } from '~/types/navigation.types';
-import type { Organization } from '~/types/organizations.types';
+import type { WhatsappLinks } from '~~/shared/types/navigation.types';
+import type { Organization } from '~~/shared/types/organization';
 import IntroSectionHeader from '~/components/global/IntroSectionHeader.vue';
 
 

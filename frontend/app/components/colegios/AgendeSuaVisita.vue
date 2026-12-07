@@ -6,8 +6,8 @@
  */
 
 import { computed, ref } from "vue";
-import { useEmail } from "~/composables/api/useEmail";
-import type { EducationalTypes, Organization } from "~/types/organizations.types";
+import { useEmail } from "~/composables/useEmail";
+import type { EducationalTypes, Organization } from "~~/shared/types/organization";
 
 const form = ref<{
   name: string,

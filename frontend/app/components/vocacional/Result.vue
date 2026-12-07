@@ -5,7 +5,7 @@
 import ResultChart from './ResultChart.vue';
 import jsPDF from 'jspdf';
 import { useVocacional } from '~/composables/useVocacional.ts';
-import { AnalysisEnum } from '~/types/vocacional.types.ts';
+import { AnalysisEnum } from '~~/shared/types/vocacional.types';
 import { questions as data, analysis, } from '~/data/vocacional.ts';
 import I_Next from '../ui/icons/I_Next.vue';
 import I_FullScreen from '../ui/icons/I_FullScreen.vue';

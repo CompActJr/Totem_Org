@@ -1,4 +1,4 @@
-import type { Analysis, Questions } from "~/types/vocacional.types";
+import type { Analysis, Questions } from "~~/shared/types/vocacional.types";
 
 export const questions: Questions[] = [
   {

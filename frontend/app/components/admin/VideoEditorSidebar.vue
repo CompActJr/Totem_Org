@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import type { CreateVideoSchema, Video, VideoEditorMode } from '~~/shared/videos'
+import type { CreateVideoSchema } from '~~/shared/schemas/videos.schema'
+import type { Video, VideoEditorMode } from '~~/shared/types/videos'
 
 const props = defineProps<{
   mode: VideoEditorMode

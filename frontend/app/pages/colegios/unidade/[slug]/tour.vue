@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import Viewer360 from '~/components/global/Viewer360.vue';
-import { useOrganizations } from '~/composables/api/useOrganizations';
-import type { Organization } from '~/types/organizations.types';
+import { useOrganizations } from '~/composables/useOrganizations';
+import type { Organization } from '~~/shared/types/organization';
 
 definePageMeta({ layout: 'colegios' })
 

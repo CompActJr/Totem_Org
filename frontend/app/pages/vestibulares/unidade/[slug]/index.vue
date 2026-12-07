@@ -7,9 +7,9 @@ import GoogleMaps from '~/components/global/GoogleMaps.vue';
 import HeroVocacional from '~/components/colegios/HeroVocacional.vue';
 import SectionLayout from '~/components/ui/SectionLayout.vue';
 import WhatsappButton from '~/components/global/WhatsappButton.vue';
-import { useOrganizations } from '~/composables/api/useOrganizations';
-import type { WhatsappLinks } from '~/types/navigation.types';
-import type { Organization } from '~/types/organizations.types';
+import { useOrganizations } from '~/composables/useOrganizations';
+import type { WhatsappLinks } from '~~/shared/types/navigation.types';
+import type { Organization } from '~~/shared/types/organization';
 import CTA from '~/components/ui/buttons/CTA.vue';
 
 definePageMeta({ layout: 'vestibulares' })

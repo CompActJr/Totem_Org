@@ -7,9 +7,9 @@ import HeroSliderCTA from '~/components/global/HeroSliderCTA.vue'
 import GoogleMaps from '~/components/global/GoogleMaps.vue'
 import SectionLayout from '~/components/ui/SectionLayout.vue'
 import WhatsappButton from '~/components/global/WhatsappButton.vue'
-import { useOrganizations } from '~/composables/api/useOrganizations'
-import type { WhatsappLinks } from '~/types/navigation.types'
-import { EducationalEnum, type Organization } from '~/types/organizations.types'
+import { useOrganizations } from '~/composables/useOrganizations'
+import type { WhatsappLinks } from '~~/shared/types/navigation.types'
+import { EducationalEnum, type Organization } from '~~/shared/types/organization'
 import IntroSectionHeader from '~/components/global/IntroSectionHeader.vue'
 
 definePageMeta({ layout: 'colegios' })

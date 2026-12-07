@@ -3,7 +3,7 @@
  * @author Jonas
  */
 
-import type { Response } from "~/types/vocacional.types";
+import type { Response } from "~~/shared/types/vocacional.types";
 
 export interface VocacionalState {
   step: number;

@@ -1,7 +1,7 @@
 <script lang="ts" setup>
-import { useGaleria } from '~/composables/api/useGaleria'
-import { useUpload } from '~/composables/api/useUpload'
-import type { GalleryItem } from '~~/shared/galeria'
+import { useGaleria } from '~/composables/useGaleria'
+import { useUpload } from '~/composables/useUpload'
+import type { GalleryItem } from '~~/shared/schemas/galeria.schema'
 
 definePageMeta({ layout: 'admin' })
 

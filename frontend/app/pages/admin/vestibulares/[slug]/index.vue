@@ -1,6 +1,6 @@
 <script lang="ts" setup>
-import { useOrganizations } from '~/composables/api/useOrganizations'
-import type { Organization } from '~/types/organizations.types'
+import { useOrganizations } from '~/composables/useOrganizations'
+import type { Organization } from '~~/shared/types/organization'
 
 
 definePageMeta({

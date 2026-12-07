@@ -1,5 +1,5 @@
 <script setup lang="ts" >
-import type { WhatsappLinks } from '~/types/navigation.types';
+import type { WhatsappLinks } from '~~/shared/types/navigation.types';
 
 const props = defineProps<{
   links: WhatsappLinks[]

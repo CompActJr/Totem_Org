@@ -6,7 +6,7 @@
 import { ref, onMounted, onBeforeUnmount } from 'vue'
 import type { Viewer } from '@photo-sphere-viewer/core'
 import { GalleryPlugin } from '@photo-sphere-viewer/gallery-plugin';
-import type { Panorama } from '~/types/organizations.types';
+import type { Panorama } from '~~/shared/types/organization';
 
 interface Props {
   panoramas: Panorama[]

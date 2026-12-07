@@ -1,5 +1,5 @@
 // app/middleware/auth.global.ts
-import { useAuthSession } from '~/composables/api/session'
+import { useAuthSession } from '~/composables/session'
 
 export default defineNuxtRouteMiddleware(async (to) => {
   const isAdmin = to.path === '/admin' || to.path.startsWith('/admin/')

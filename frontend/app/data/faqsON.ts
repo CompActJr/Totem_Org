@@ -1,4 +1,4 @@
-import type { FaqType } from "~/types/organizations.types"
+import type { FaqType } from "~~/shared/types/organization"
 
 export const faqsON: FaqType[] = [
     {

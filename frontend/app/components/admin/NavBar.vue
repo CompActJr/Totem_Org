@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { useAuthSession } from '~/composables/api/session';
-import { useAuth } from '~/composables/api/useAuth';
+import { useAuthSession } from '~/composables/session';
+import { useAuth } from '~/composables/useAuth';
 
 const { logout, pending } = useAuth()
 const router = useRouter();

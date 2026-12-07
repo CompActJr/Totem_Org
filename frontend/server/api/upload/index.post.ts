@@ -1,5 +1,6 @@
-import { galleryItemSchema, uploadImageSchema } from '~~/shared/galeria'
-import { getBearerAuthHeaders } from '../../utils/auth'
+import { galleryItemSchema } from '~~/shared/schemas/galeria.schema'
+import { uploadImageSchema } from '~~/shared/schemas/upload.schema'
+import { getBearerAuthHeaders } from '~~/server/utils/auth'
 
 export default defineEventHandler(async (event) => {
   const body = (await readValidatedBody(event, uploadImageSchema.safeParse)).data

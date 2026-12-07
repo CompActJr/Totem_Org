@@ -4,8 +4,8 @@
  */
 
 
-import type { Portal, WhatsappLinks } from "~/types/navigation.types";
-import type { Organization } from "~/types/organizations.types";
+import type { Portal, WhatsappLinks } from "~~/shared/types/navigation.types";
+import type { Organization } from "~~/shared/types/organization";
 
 export const niveis = [
   {

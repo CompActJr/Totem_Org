@@ -6,7 +6,7 @@ import I_Tags from '../ui/icons/I_Tags.vue';
 import I_Calendar from '../ui/icons/I_Calendar.vue';
 import I_Favorite from '../ui/icons/I_Favorite.vue';
 import I_Edit from '../ui/icons/I_Edit.vue';
-import type { Post } from '~~/shared/posts.ts';
+import type { Post } from '~~/shared/types/posts';
 
 const props = withDefaults(defineProps<{post: Post; adminMode?: boolean}>(), {
   adminMode: false,
