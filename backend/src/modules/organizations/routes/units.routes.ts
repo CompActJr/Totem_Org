@@ -5,7 +5,7 @@ import z from "zod";
 import { errorResponseSchema, AppError } from "../../../config/errorHandler.js";
 import { updateResponse, createResponse, deleteResponse } from "../../../types/api.types.js";
 import { unitResponseSchema, updateUnitInput } from "../schemas/units.schemas.js";
-import { findUnitBySlug, updateUnit, addDiferencial, removeDiferencial } from "../services/unit.service.js";
+import { findAll, findUnitBySlug, updateUnit, addDiferencial, removeDiferencial } from "../services/unit.service.js";
 
 const idParam = () => z.coerce.number({ error: "O ID precisa ser um número válido" }).int().positive();
 const unitTypeParam = z.enum(["colegios", "vestibulares"]);
@@ -39,35 +39,6 @@ export async function unitsRoutes(fastify: FastifyInstance) {
     },
     async (request, reply) => {
       const unit = await findUnitBySlug(fastify, request.params.slug, request.params.type);
-
-      if (!unit) {
-        throw new AppError(404, "Unidade não encontrada.", "Not Found");
-      }
-
-      return reply.status(200).send(unit);
-    },
-  );
-
-  app.get(
-    "/api/units/:slug",
-    {
-      schema: {
-        tags: ["Units"],
-        summary: "Buscar unidade por slug",
-        description: "Retorna os dados públicos de uma unidade cadastrada. Opcionalmente aceita o tipo via query para garantir que o slug pertença ao portal correto.",
-        params: z.object({ slug: z.string().trim().min(1) }),
-        querystring: z.object({
-          type: unitTypeParam.optional(),
-        }),
-        response: {
-          200: unitResponseSchema,
-          404: errorResponseSchema,
-        },
-      },
-    },
-    async (request, reply) => {
-      const type = request.query.type;
-      const unit = await findUnitBySlug(fastify, request.params.slug, type);
 
       if (!unit) {
         throw new AppError(404, "Unidade não encontrada.", "Not Found");
@@ -150,6 +121,28 @@ export async function unitsRoutes(fastify: FastifyInstance) {
     async (request, reply) => {
       const response = await removeDiferencial(fastify, request.params.id, request.body.diferencial);
       return reply.status(200).send(response);
+    },
+  );
+
+  app.get(
+    "/api/units",
+    {
+      schema: {
+        tags: ["Units"],
+        summary: "Listar unidades",
+        description: "Retorna uma lista de unidades cadastradas. Aceita filtro por portal (colegios ou vestibulares).",
+        querystring: z.object({
+          type: unitTypeParam.optional(),
+        }),
+        response: {
+          200: z.array(unitResponseSchema),
+          404: errorResponseSchema,
+        },
+      },
+    },
+    async (request, reply) => {
+      const units = await findAll(fastify, request.query.type);
+      return reply.status(200).send(units);
     },
   );
 }

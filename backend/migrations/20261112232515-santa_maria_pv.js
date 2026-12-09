@@ -20,7 +20,7 @@ export const up = async (db, client) => {
             email: 'secretaria.santamaria@soutotem.com.br',
             facebook: 'https://www.facebook.com/totemvestibular/',
             instagram: 'https://www.instagram.com/totemvestibulares/',
-            maps: '',
+            maps: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3466.211859570699!2d-53.81123312365839!3d-29.68463677510658!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9503cb558e9192bd%3A0xe66df1eee7acb952!2sTotem%20Vestibulares%20-%20Santa%20Maria!5e0!3m2!1spt-BR!2sbr!4v1796778441645!5m2!1spt-BR!2sbr',
             levels: [],
             banners: ['/banners/BANNER_PV_SANTA_MARIA.jpg'],
             panoramas: [],

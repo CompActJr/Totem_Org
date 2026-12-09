@@ -4,7 +4,7 @@ import type { AgendamentoPayload, ContatoPayload } from "~~/shared/types/email"
 export function useEmail() {
   async function enviarAgendamento(request: AgendamentoPayload) {
     const body = agendamentoSchema.parse(request)
-    return await $fetch('/api/email/matricula', {
+    return await $fetch('/api/emails/matricula', {
       method: 'POST',
       body,
     })
@@ -12,7 +12,7 @@ export function useEmail() {
 
   async function enviarContato(request: ContatoPayload) {
     const body = contatoSchema.parse(request)
-    return await $fetch('/api/email/contato', {
+    return await $fetch('/api/emails/contato', {
       method: 'POST',
       body,
     })

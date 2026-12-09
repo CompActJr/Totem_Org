@@ -279,3 +279,8 @@ Execute migrações com a mesma `MONGO_URL` do ambiente de destino, usando um
 ambiente controlado. Não execute `migrate:down` em produção sem avaliar o
 impacto da reversão.
 
+
+conferir dns de emails
+```bash
+dig @8.8.8.8 MX soutotem.com.br +short
+```

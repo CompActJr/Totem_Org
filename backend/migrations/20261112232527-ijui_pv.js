@@ -20,7 +20,7 @@ export const up = async (db, client) => {
             email: 'secretaria.ijui@soutotem.com.br',
             facebook: 'https://www.facebook.com/totemvestibular/',
             instagram: 'https://www.instagram.com/totemvestibulares/',
-            maps: '',
+            maps: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1043.5593395882916!2d-53.91891577283823!3d-28.386014652083677!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94fc2d9bfa42f1a1%3A0xedce56f980556818!2sTotem%20Vestibulares%20-%20Iju%C3%AD!5e0!3m2!1spt-BR!2sbr!4v1796778612941!5m2!1spt-BR!2sbr',
             levels: [],
             banners: ['/banners/BANNER_PV_IJUI.jpg'],
             panoramas: [],
