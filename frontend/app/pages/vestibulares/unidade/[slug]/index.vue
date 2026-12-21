@@ -1,19 +1,19 @@
 <script setup lang="ts">
 import DepoimentosCarousel from '~/components/global/DepoimentosCarousel.vue';
-import ProfessorCard from '~/components/global/ProfessorCard.vue';
-import HeroSlider from '~/components/global/HeroSlider.vue';
-import Grid from '~/components/ui/cards/Grid.vue';
 import GoogleMaps from '~/components/global/GoogleMaps.vue';
-import HeroVocacional from '~/components/colegios/HeroVocacional.vue';
-import SectionLayout from '~/components/ui/SectionLayout.vue';
+import HeroSlider from '~/components/global/HeroSlider.vue';
+import ProfessorCard from '~/components/global/ProfessorCard.vue';
 import WhatsappButton from '~/components/global/WhatsappButton.vue';
+import SectionLayout from '~/components/ui/SectionLayout.vue';
+import CTA from '~/components/ui/buttons/CTA.vue';
+import Grid from '~/components/ui/cards/Grid.vue';
+import CursoCard from '~/components/vestibulares/CursoCard.vue';
+import PopUpCurso from '~/components/vestibulares/curso/PopUpCurso.vue';
 import { useOrganizations } from '~/composables/useOrganizations';
 import type { WhatsappLinks } from '~~/shared/types/navigation.types';
 import type { Organization, TurmaType } from '~~/shared/types/organization';
-import CTA from '~/components/ui/buttons/CTA.vue';
 import SectionMatricula from '../../SectionMatricula.vue';
-import CursoCard from '~/components/vestibulares/CursoCard.vue';
-import PopUpCurso from '~/components/vestibulares/curso/PopUpCurso.vue';
+import FaqsPopUp from '~/components/vestibulares/FaqsPopUp.vue';
 
 definePageMeta({ layout: 'vestibulares' })
 
@@ -221,6 +221,13 @@ useSeoMeta({
     <GoogleMaps v-if="unidade" :unidade="unidade" />
 
     <WhatsappButton :links="whatsappLinks" />
+
+    <FaqsPopUp :faqs="unidade.faqs">
+        <template #faqHeader>
+            <h2 class="text-lg font-bold">Dúvidas frequentes</h2>
+            <p class="mt-0.5 text-sm text-orange-50">Estamos aqui para ajudar</p>
+        </template>
+    </FaqsPopUp>
 
   </main>
 

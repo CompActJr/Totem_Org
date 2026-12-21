@@ -3,7 +3,7 @@
 import HeroSlider from '~/components/global/HeroSlider.vue';
 import Grid from '~/components/ui/cards/Grid.vue';
 import WhatsappButton from '~/components/global/WhatsappButton.vue';
-import { faqsVestibulares } from '~/data/faqsON';
+import { faqsVestibulares } from '~/data/faqs';
 import { unidadesVestibulares, whatssapLinks } from '~/data/static';
 import type { WhatsappLinks } from '~~/shared/types/navigation.types';
 import type { Organization } from '~~/shared/types/organization';
@@ -12,7 +12,7 @@ import SectionLayout from '~/components/ui/SectionLayout.vue';
 import DepoimentosCarousel from '~/components/global/DepoimentosCarousel.vue';
 import { useOrganizations } from '~/composables/useOrganizations';
 import CardUnit from '~/components/global/CardUnit.vue';
-import FaqsSection from '~/components/vestibulares/FaqsSection.vue';
+import FaqsPopUp from '~/components/vestibulares/FaqsPopUp.vue';
 import CTA from '~/components/ui/buttons/CTA.vue';
 
 definePageMeta({
@@ -22,7 +22,7 @@ definePageMeta({
     ogTitle: 'Vestibulares Totem - Educação de Qualidade',
     ogDescription: 'O Vestibulares Totem oferece educação de qualidade, preparando os alunos para o sucesso acadêmico e pessoal.',
     ogImage: '/logos/logo-vestibulares.png',
-    ogUrl: 'https://vestibulares.compactjr.com.br/',
+    ogUrl: 'https://soutotem.com.br/vestibulares',
     ogType: 'website',
     robots: 'index, follow',
 })
@@ -163,7 +163,12 @@ if (!unidade.value) {
         </template>
     </SectionLayout>
 
-    <FaqsSection :faqs="faqsVestibulares"/>
+    <FaqsPopUp>
+        <template #faqHeader>
+            <h2 class="text-lg font-bold">Dúvidas frequentes</h2>
+            <p class="mt-0.5 text-sm text-orange-50">Estamos aqui para ajudar</p>
+        </template>
+    </FaqsPopUp>
 
     <WhatsappButton :links="whatsappLinksFiltered" />
 
